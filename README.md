@@ -16,5 +16,4 @@ An interactive HR Analytics Dashboard built using Power BI to analyze employee a
 
 # Dashboard Preview
 
-![HR Analytics Dashboard]
-(HR-Analytics-Dashboard.png)
+![HR Analytics Dashboard](HR-Analytics-Dashboard.png)
